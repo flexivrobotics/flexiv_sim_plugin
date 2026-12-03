@@ -47,7 +47,7 @@ In theory, any simulator that meets the following criteria should work:
 | --------------------- | ------------ | -------------------- | ---------------------- |
 | Linux (Ubuntu 20.04+) | x86_64       | GCC v9.4+            | 3.10, 3.12, 3.14       |
 
-Each release of Flexiv Sim Plugin works with specific versions of Flexiv Elements Studio, listed in the COMPATIBILITY section of its [release notes](https://github.com/flexivrobotics/flexiv_sim_plugin/releases). The [Flexiv SDK compatibility](https://flexivrobotics.github.io/flexiv_sdk_compatibility/) page shows them for every Flexiv SDK, side by side.
+Each release of Flexiv Sim Plugin works with specific versions of Flexiv Elements Studio, listed in the COMPATIBILITY section of its [release notes](https://github.com/flexivrobotics/flexiv_sim_plugin/releases). The [Flexiv SDK compatibility](https://flexivrobotics.github.io/flexiv_sdk_compatibility/) page lists them next to the other Flexiv SDKs', such as RDK, to help pick versions that work together.
 
 
 ## Quick Start - Python
