@@ -38,12 +38,15 @@ public:
      * @brief Send robot states data to Flexiv Elements Studio.
      * @param[in] robot_states States data of the simulated robot in the external simulator.
      * @return True: data sent successfully; false: failed to send data.
+     * @note Robot commands that arrived before this call were computed from older states:
+     * WaitForRobotCommands() doesn't return for them, and waits for the commands computed from
+     * these states.
      */
     bool SendRobotStates(const SimRobotStates& robot_states);
 
     /**
      * @brief Blocks until the next data packet of robot commands from Flexiv Elements Studio is
-     * received or timeout.
+     * received or timeout. After SendRobotStates(), only commands that arrive after it count.
      * @param[in] timeout_ms Maximum wait time before this function returns. Must set a value to
      * avoid deadlock. Unit: [ms].
      * @return True: packet received before timeout; false: packet not received before timeout.
