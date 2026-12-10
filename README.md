@@ -55,9 +55,11 @@ Each release of Flexiv Sim Plugin works with specific versions of Flexiv Element
 
 ### Install the Python package
 
-On all supported platforms, the Python package of Sim Plugin for a specific Python version can be installed using the `pip` module:
+Install the release line of the Python package that works with your Elements Studio, as listed under [Environment Compatibility](#environment-compatibility), using the `pip` module:
 
-    python3 -m pip install flexivsimplugin
+    python3 -m pip install "flexivsimplugin==X.Y.*"
+
+Replace `X.Y` with the release line, e.g. `1.4` for Elements Studio v3.11.2 and v3.11.4, or `2.2` for Elements Studio v3E.2. Without a version, `pip` installs the newest release, which may not work with your Elements Studio.
 
 NOTE: replace python3 with a specific version (e.g. python3.10) if your default python3 is not one of the versions listed in the table above.
 
